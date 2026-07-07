@@ -1,0 +1,44 @@
+# Build output
+bin/
+obj/
+TestResults/
+artifacts/
+
+# IDE / editor
+.vscode/
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+*.cache
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Local secrets / overrides
+.mcp.json
+appsettings.Local.json
+*.local.json
+
+# Local .fig samples/designs
+example.fig
+*.fig
+!fixtures/**/*.fig
+
+# Generated dumps from .fig inspection
+*.raw.json
+*.tree.json
+*.nodes.json

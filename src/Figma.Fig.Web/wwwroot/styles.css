@@ -1,0 +1,11 @@
+body { font-family: system-ui, sans-serif; margin: 16px; color: #111; background: #fff; }
+header { margin-bottom: 16px; }
+h1 { margin: 0 0 8px; font-size: 20px; }
+h2 { margin: 0 0 8px; font-size: 16px; }
+button, input { font: inherit; margin: 2px; }
+main { display: grid; grid-template-columns: minmax(320px, 45%) 1fr; gap: 16px; align-items: start; }
+section { border: 1px solid #ddd; padding: 12px; min-height: 600px; overflow: auto; }
+#summary { margin-top: 8px; font-size: 13px; }
+#tree { margin-top: 10px; }
+#node { margin: 0; white-space: pre-wrap; overflow: auto; max-height: 78vh; font-size: 12px; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } }

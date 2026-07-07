@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Figma.Fig Debug Viewer</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jstree@3.3.17/dist/themes/default/style.min.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Figma.Fig Debug Viewer</h1>
+    <form id="uploadForm">
+      <input id="fileInput" type="file" accept=".fig">
+      <button type="submit">Upload</button>
+    </form>
+    <div id="summary"></div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Tree</h2>
+      <label>Depth <input id="depthInput" type="number" min="0" value="5"></label>
+      <label>Children <input id="childrenInput" type="number" min="1" value="200"></label>
+      <button id="reloadButton">Reload tree</button>
+      <input id="searchInput" type="search" placeholder="Search loaded tree">
+      <div id="tree"></div>
+    </section>
+    <section>
+      <h2>Node</h2>
+      <pre id="node">Load a file, then select a node.</pre>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jstree@3.3.17/dist/jstree.min.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
