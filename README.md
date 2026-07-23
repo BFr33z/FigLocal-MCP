@@ -1,4 +1,4 @@
-# 🧩 FigLocal MCP
+# 🧩 Figma Local MCP
 
 🔍 **Local-first MCP and C# toolkit for Figma `.fig` files.**
 
@@ -214,3 +214,4 @@ No test project is currently included.
 ## 📝 Notes
 
 Kiwi schemas are embedded in `.fig` files, so the parser decodes dynamic raw objects first and builds a small typed model on top. Unknown Figma fields remain available through raw node data.
+
